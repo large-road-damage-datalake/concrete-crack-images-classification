@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/Concrete Crack Images for Classification\\cracked\\09013.jpg",
+      "source": "09013.jpg",
       "classes": [
         "cracked"
       ],
@@ -19,7 +19,7 @@
     },
     {
       "file": "sample_02_c1_non-cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/Concrete Crack Images for Classification\\non-cracked\\00870.jpg",
+      "source": "00870.jpg",
       "classes": [
         "non-cracked"
       ],
@@ -36,7 +36,7 @@
     },
     {
       "file": "sample_03_c1_non-cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/Concrete Crack Images for Classification\\non-cracked\\00820.jpg",
+      "source": "00820.jpg",
       "classes": [
         "non-cracked"
       ],
@@ -53,7 +53,7 @@
     },
     {
       "file": "sample_04_c1_non-cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/Concrete Crack Images for Classification\\non-cracked\\01876.jpg",
+      "source": "01876.jpg",
       "classes": [
         "non-cracked"
       ],
@@ -70,7 +70,7 @@
     },
     {
       "file": "sample_05_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/Concrete Crack Images for Classification\\cracked\\13790_1.jpg",
+      "source": "13790_1.jpg",
       "classes": [
         "cracked"
       ],
@@ -87,7 +87,7 @@
     },
     {
       "file": "sample_06_c1_non-cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/Concrete Crack Images for Classification\\non-cracked\\03649.jpg",
+      "source": "03649.jpg",
       "classes": [
         "non-cracked"
       ],
@@ -104,7 +104,7 @@
     },
     {
       "file": "sample_07_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/Concrete Crack Images for Classification\\cracked\\15398_1.jpg",
+      "source": "15398_1.jpg",
       "classes": [
         "cracked"
       ],
@@ -121,7 +121,7 @@
     },
     {
       "file": "sample_08_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/Concrete Crack Images for Classification\\cracked\\08025.jpg",
+      "source": "08025.jpg",
       "classes": [
         "cracked"
       ],
@@ -138,7 +138,7 @@
     },
     {
       "file": "sample_09_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/Concrete Crack Images for Classification\\cracked\\05549.jpg",
+      "source": "05549.jpg",
       "classes": [
         "cracked"
       ],
@@ -155,7 +155,7 @@
     },
     {
       "file": "sample_10_c1_cracked.jpg",
-      "source": "D:/PhD/Datasets/classification/Concrete Crack Images for Classification\\cracked\\07639.jpg",
+      "source": "07639.jpg",
       "classes": [
         "cracked"
       ],
